@@ -1,0 +1,13 @@
+TEST CASES
+
+1. Valid Country
+Input:India
+Output:Displays country details
+
+2. Another Country
+Input:Japan
+Output:Displays Japan details
+
+3. Invalid Country
+Input:abcd
+Output:Error fetching data
